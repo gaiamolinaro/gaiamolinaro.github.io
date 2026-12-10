@@ -11,14 +11,14 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "publications",
-          description: "peer-reviewed publications in reversed chronological order",
+          description: "peer-reviewed publications and preprints in reverse chronological order",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
         },{id: "nav-outreach",
           title: "outreach",
-          description: "invited talks, conference presentations, and press coverage",
+          description: "guest lectures, invited talks, conference presentations, and press coverage",
           section: "Navigation",
           handler: () => {
             window.location.href = "/outreach/";
