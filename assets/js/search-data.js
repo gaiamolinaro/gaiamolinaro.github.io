@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-outreach",
           title: "outreach",
-          description: "guest lectures, invited talks, conference presentations, and press coverage",
+          description: "invited talks, conference presentations, guest lectures, and press coverage",
           section: "Navigation",
           handler: () => {
             window.location.href = "/outreach/";
