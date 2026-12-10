@@ -2,7 +2,7 @@
 layout: page
 permalink: /outreach/
 title: outreach
-description: guest lectures, invited talks, conference presentations, and press coverage
+description: invited talks, conference presentations, guest lectures, and press coverage
 nav: true
 nav_order: 3
 ---
@@ -64,13 +64,9 @@ h2.category a:hover {
 }
 </style>
 
-<h2 class="category"><a id="guest lectures" href=".#guest lectures">guest lectures</a></h2>
-<ul>
-	<li>Princeton University <a href="https://humans.cs.princeton.edu/teaching/fall2026_reasoning_with_data.html" target="_blank">COS 424 Reasoning with Data</a>. Princeton, USA, 2026.</li>
-</ul>
-
 <h2 class="category"><a id="invited talks" href=".#invited talks">invited talks</a></h2>
 <ul>
+    <li>Panel presentation at <a href="https://luma.com/ai-9yem" target="_blank">ALICE x AI Circle NeurIPS Expert Panel on Trust at Scale</a>. Atlanta, USA, 2026.</li>
     <li>Talk at <a href="https://luma.com/xmopvm49" target="_blank">NYU &times; Microsoft Ethical Tech Summit</a>. New York, USA, 2026.</li>
     <li>Talk at the Princeton University <a href="https://humans.cs.princeton.edu/people/" target="_blank">Humans &amp; Machines Lab</a>. Princeton, USA, 2026.</li>
     <li>Talk at the Rotary Club <a href="https://lamorindasunrise.org/speakers" target="_blank">Lamorinda Sunrise</a>. Lafayette, USA, 2026.</li>
@@ -94,7 +90,7 @@ h2.category a:hover {
 <h2 class="category"><a id="conference presentations" href=".#conference presentations">conference presentations</a></h2>
 <ul>
 	<li><b>Language Model Goal Selection Differs from Humans' in a Self-Directed Learning Task.</b><br><u>Molinaro, G.</u>, August, D., Perszyk, D., & Collins, A. G. E.<br>Poster at <i>NeurIPS</i>, 2026 <br><a class="btn btn-sm z-depth-0" role="button" href="https://neurips.cc/virtual/2024/poster/95893" target="_blank" >HTML</a></li>
-    <li><b>Language Model Goal Selection Differs from Humans' in a Self-Directed Learning Task.</b><br><u>Molinaro, G.</u>, August, D., Perszyk, D., & Collins, A. G. E.<br>Poster at <i>NeurIPS workshop on the Evaluation of Interactive Agents</i>, 2026 <br><a class="btn btn-sm z-depth-0" role="button" href="https://eval-interactive-agents-workshop.github.io/" target="_blank" >HTML</a></li>
+    <li><b>Language Model Goal Selection Differs from Humans' in a Self-Directed Learning Task.</b><br><u>Molinaro, G.</u>, August, D., Perszyk, D., & Collins, A. G. E.<br>Poster at <i>NeurIPS Workshop on the Evaluation of Interactive Agents</i>, 2026 <br><a class="btn btn-sm z-depth-0" role="button" href="https://eval-interactive-agents-workshop.github.io/" target="_blank" >HTML</a></li>
     <li><b>Language Model Goal Selection Differs from Humans' in a Self-Directed Learning Task.</b><br><u>Molinaro, G.</u>, August, D., Perszyk, D., & Collins, A. G. E.<br>Talk at the <i>Human-AI Complementarity Workshop</i>, 2026 <br><a class="btn btn-sm z-depth-0" role="button" href="https://www.cmu.edu/ai-sdm/research/human-ai-workshop/index.html" target="_blank" >HTML</a><a class="btn btn-sm z-depth-0" role="button" href="https://youtu.be/tOlHfqk9LrQ?si=sw1Krc1RNqON0sHh" target="_blank">VIDEO</a></li>
     <li><b>Keep it in sight: Reward function compression through goal visibility.</b><br>Chen, X., Li, C., <u>Molinaro, G.</u>, & Collins, A. G. E.<br>Poster at <i>CCN</i>, 2026 <br><a class="btn btn-sm z-depth-0" role="button" href="https://2026.ccneuro.org/poster/?id=VwYInCZC8O" target="_blank" >HTML</a></li>
     <li><b>Investigating the role of representation switching costs in goal persistence bias.</b><br><u>Molinaro, G.</u>, Lidayan, A., & Collins, A. G. E.<br>Poster at <i>CogSci</i>, 2026 <br><a class="btn btn-sm z-depth-0" role="button" href="https://escholarship.org/uc/item/4mv3s3fq" target="_blank" >HTML</a></li>
@@ -116,6 +112,11 @@ h2.category a:hover {
     <li><b>Humans imperfectly recruit reward systems to learn to achieve novel, unique goals.</b><br><u>Molinaro, G.</u>, & Collins, A. G. E.<br>Poster at <i>RLDM</i>, 2022</li>
     <li><b>How children decide what they want to know.</b><br><u>Molinaro, G.</u>, Cogliati Dezza, I., & Sharot, T.<br>Poster at <i>CNS</i>, 2022</li>
     <li><b>The effects of social rewards on incidental episodic memory.</b><br><u>Molinaro, G.</u>, & Russell, C.<br>Talk at <i>Neuromatch Conference</i>, 2020 <br><a class="btn btn-sm z-depth-0" role="button" href="https://psyarxiv.com/7xrct/" target="_blank">HTML</a><a class="btn btn-sm z-depth-0" role="button" href="https://neuromatch.io/abstract/?submission_id=recet8YEcwdOjH2y3" target="_blank">ABS</a><a class="btn btn-sm z-depth-0" role="button" href="https://www.youtube.com/watch?v=pWVt1uKSZYk&t=35s&ab_channel=NeuromatchConference" target="_blank">VIDEO</a></li>
+</ul>
+
+<h2 class="category"><a id="guest lectures" href=".#guest lectures">guest lectures</a></h2>
+<ul>
+	<li>Princeton University <a href="https://humans.cs.princeton.edu/teaching/fall2026_reasoning_with_data.html" target="_blank">COS 424 Reasoning with Data</a>. Princeton, USA, 2026.</li>
 </ul>
 
 <h2 class="category"><a id="press coverage" href=".#press coverage">press coverage</a></h2>
